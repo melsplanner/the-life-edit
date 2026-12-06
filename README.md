@@ -1,1 +1,2 @@
 Version 3.2: responsive desktop sidebar, shared pen controls, live Firestore listener. Same-page conflicts are blocked, not merged. Offline persistence not implemented. Back up before upgrading. Test on all devices.
+Version 4.0: notebook styling, dated work diary, editable checklist lines. Back up before upgrading. Existing work tasks are retained under Previous work tasks. Browser and device testing required.
