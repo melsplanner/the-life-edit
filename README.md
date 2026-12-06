@@ -1,2 +1,1 @@
-# the-life-edit
-An interactive digital planner for work, home and everything in between. Your life, beautifully organised.
+The Life Edit 3.1 — Design update. Upload all five files to the existing GitHub Pages repository. Existing Firebase paths retained. Export a backup before upgrading. Test login, sync and handwriting on each device.
