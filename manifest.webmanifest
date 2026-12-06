@@ -1,0 +1,1 @@
+{"name": "The Life Edit", "short_name": "Life Edit", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#faf7f4", "theme_color": "#e8d9ed", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
