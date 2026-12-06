@@ -1,1 +1,1 @@
-The Life Edit 3.1 — Design update. Upload all five files to the existing GitHub Pages repository. Existing Firebase paths retained. Export a backup before upgrading. Test login, sync and handwriting on each device.
+Version 3.2: responsive desktop sidebar, shared pen controls, live Firestore listener. Same-page conflicts are blocked, not merged. Offline persistence not implemented. Back up before upgrading. Test on all devices.
